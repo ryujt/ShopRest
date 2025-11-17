@@ -1,6 +1,25 @@
-{"id":"1","name":"자전거","price":100000,"image":"/images/1.webp","thumbnail":"/images/1_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
-{"id":"2","name":"핸드폰","price":200000,"image":"/images/2.webp","thumbnail":"/images/2_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
-{"id":"3","name":"노트북","price":300000,"image":"/images/3.webp","thumbnail":"/images/3_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
-{"id":"4","name":"키보드","price":40000,"image":"/images/4.webp","thumbnail":"/images/4_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
-{"id":"5","name":"마우스","price":20000,"image":"/images/5.webp","thumbnail":"/images/5_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
-{"id":"6","name":"헤드폰","price":80000,"image":"/images/6.webp","thumbnail":"/images/6_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"1","name":"자전거","price":100000,"category":"스포츠","description":"도심형 접이식 자전거, 가볍고 휴대성이 좋습니다.","stock":15,"rating":4.5,"image":"/images/1.webp","thumbnail":"/images/1_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"2","name":"핸드폰","price":200000,"category":"전자기기","description":"최신형 스마트폰, 고성능 카메라와 5G 지원","stock":30,"rating":4.8,"image":"/images/2.webp","thumbnail":"/images/2_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"3","name":"노트북","price":300000,"category":"전자기기","description":"고성능 업무용 노트북, SSD 512GB, RAM 16GB","stock":10,"rating":4.7,"image":"/images/3.webp","thumbnail":"/images/3_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"4","name":"키보드","price":40000,"category":"컴퓨터주변기기","description":"기계식 키보드, RGB 백라이트 지원","stock":25,"rating":4.3,"image":"/images/4.webp","thumbnail":"/images/4_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"5","name":"마우스","price":20000,"category":"컴퓨터주변기기","description":"무선 게이밍 마우스, DPI 조절 가능","stock":50,"rating":4.4,"image":"/images/5.webp","thumbnail":"/images/5_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"6","name":"헤드폰","price":80000,"category":"음향기기","description":"노이즈 캔슬링 무선 헤드폰, 배터리 30시간 지속","stock":20,"rating":4.6,"image":"/images/6.webp","thumbnail":"/images/6_thumbnail.webp","createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"7","name":"블루투스 스피커","price":55000,"category":"음향기기","description":"휴대용 방수 블루투스 스피커, 10시간 재생","stock":40,"rating":4.2,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"8","name":"스마트워치","price":150000,"category":"전자기기","description":"건강관리 기능이 강화된 스마트워치","stock":18,"rating":4.5,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"9","name":"태블릿","price":250000,"category":"전자기기","description":"10인치 태블릿, 학습 및 업무용으로 최적","stock":12,"rating":4.4,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"10","name":"무선이어폰","price":95000,"category":"음향기기","description":"ANC 기능 지원 무선 이어폰","stock":35,"rating":4.7,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"11","name":"모니터","price":220000,"category":"컴퓨터주변기기","description":"27인치 QHD 모니터, 144Hz 주사율","stock":8,"rating":4.6,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"12","name":"웹캠","price":45000,"category":"컴퓨터주변기기","description":"1080p 화질 웹캠, 재택근무용","stock":22,"rating":4.1,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"13","name":"외장하드","price":85000,"category":"저장장치","description":"2TB USB 3.0 외장하드","stock":30,"rating":4.3,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"14","name":"SSD","price":120000,"category":"저장장치","description":"1TB NVMe SSD, 읽기 속도 3500MB/s","stock":15,"rating":4.8,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"15","name":"USB 메모리","price":18000,"category":"저장장치","description":"64GB USB 3.1 메모리","stock":60,"rating":4.0,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"16","name":"책상","price":180000,"category":"가구","description":"높이 조절 가능한 스탠딩 책상","stock":5,"rating":4.5,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"17","name":"의자","price":320000,"category":"가구","description":"인체공학적 메쉬 오피스 체어","stock":7,"rating":4.7,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"18","name":"조명","price":65000,"category":"가구","description":"LED 스탠드 조명, 밝기 조절 가능","stock":25,"rating":4.2,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"19","name":"백팩","price":75000,"category":"패션","description":"노트북 수납 가능한 방수 백팩","stock":20,"rating":4.4,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"20","name":"마우스패드","price":15000,"category":"컴퓨터주변기기","description":"대형 게이밍 마우스패드, 미끄럼 방지","stock":45,"rating":4.1,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"21","name":"충전기","price":35000,"category":"전자기기","description":"고속 충전 멀티포트 충전기, USB-C PD 지원","stock":28,"rating":4.5,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"22","name":"케이블","price":12000,"category":"전자기기","description":"USB-C to C 케이블 2m, 100W 지원","stock":55,"rating":4.2,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"23","name":"보조배터리","price":48000,"category":"전자기기","description":"20000mAh 보조배터리, 급속충전 지원","stock":32,"rating":4.4,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"24","name":"운동화","price":89000,"category":"패션","description":"러닝화, 쿠션감 우수","stock":40,"rating":4.6,"createdAt":"2024-12-30T00:00:00.000Z"}
+{"id":"25","name":"텀블러","price":25000,"category":"생활용품","description":"보온보냉 스테인리스 텀블러 500ml","stock":50,"rating":4.3,"createdAt":"2024-12-30T00:00:00.000Z"}

@@ -1,0 +1,6 @@
+{"id":"review001","productId":"1","userId":"do","username":"류도영","rating":5,"comment":"정말 좋은 자전거입니다. 접이식이라 보관하기도 편해요!","createdAt":"2024-12-26T10:00:00.000Z"}
+{"id":"review002","productId":"1","userId":"user001","username":"김철수","rating":4,"comment":"가격 대비 좋습니다. 다만 안장이 조금 딱딱해요.","createdAt":"2024-12-27T15:30:00.000Z"}
+{"id":"review003","productId":"2","userId":"user002","username":"이영희","rating":5,"comment":"카메라 성능이 뛰어나네요. 만족합니다!","createdAt":"2024-12-28T09:20:00.000Z"}
+{"id":"review004","productId":"3","userId":"user001","username":"김철수","rating":5,"comment":"업무용으로 완벽합니다. 속도도 빠르고 좋아요.","createdAt":"2024-12-28T18:45:00.000Z"}
+{"id":"review005","productId":"4","userId":"user003","username":"박민수","rating":4,"comment":"타건감이 좋습니다. RGB도 예뻐요.","createdAt":"2024-12-29T11:10:00.000Z"}
+{"id":"review006","productId":"6","userId":"user004","username":"정지원","rating":5,"comment":"노이즈 캔슬링이 정말 좋아요. 추천합니다!","createdAt":"2024-12-29T16:20:00.000Z"}

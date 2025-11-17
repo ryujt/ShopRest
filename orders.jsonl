@@ -1,0 +1,3 @@
+{"id":"order001","userId":"do","items":[{"productId":"1","quantity":1,"price":100000}],"totalAmount":100000,"status":"배송완료","orderDate":"2024-12-25T10:30:00.000Z","shippingAddress":"서울시 강남구"}
+{"id":"order002","userId":"user001","items":[{"productId":"3","quantity":1,"price":300000},{"productId":"4","quantity":1,"price":40000}],"totalAmount":340000,"status":"배송중","orderDate":"2024-12-28T14:20:00.000Z","shippingAddress":"서울시 서초구"}
+{"id":"order003","userId":"user002","items":[{"productId":"2","quantity":1,"price":200000}],"totalAmount":200000,"status":"주문완료","orderDate":"2024-12-29T09:15:00.000Z","shippingAddress":"부산시 해운대구"}
